@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11205.157 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScratchBankATM.Worker", "ScratchBankATM.Worker\ScratchBankATM.Worker.csproj", "{875909F1-8E86-7179-6394-A54FA9AC74A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScratchBankATM.Api", "ScratchBankATM.Api\ScratchBankATM.Api.csproj", "{16B7F31F-991C-A492-AC32-A5FC815A2A8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScratchBankATM.Application", "ScratchBankATM.Application\ScratchBankATM.Application.csproj", "{A845EDA6-31DC-FC2E-199F-5FD34172A798}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScratchBankATM.Domain", "ScratchBankATM.Domain\ScratchBankATM.Domain.csproj", "{90D538BB-C80D-1CEC-1E34-F8174AC47060}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScratchBankATM.Infrastructure", "ScratchBankATM.Infrastructure\ScratchBankATM.Infrastructure.csproj", "{8522A3F8-9278-4983-6A4D-7E1631836D19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScratchBankATM.SharedKernel", "ScratchBankATM.SharedKernel\ScratchBankATM.SharedKernel.csproj", "{81B937EF-9DF1-AAFB-8097-1A27F0E1E332}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{875909F1-8E86-7179-6394-A54FA9AC74A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{875909F1-8E86-7179-6394-A54FA9AC74A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{875909F1-8E86-7179-6394-A54FA9AC74A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{875909F1-8E86-7179-6394-A54FA9AC74A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16B7F31F-991C-A492-AC32-A5FC815A2A8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16B7F31F-991C-A492-AC32-A5FC815A2A8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16B7F31F-991C-A492-AC32-A5FC815A2A8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16B7F31F-991C-A492-AC32-A5FC815A2A8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A845EDA6-31DC-FC2E-199F-5FD34172A798}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A845EDA6-31DC-FC2E-199F-5FD34172A798}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A845EDA6-31DC-FC2E-199F-5FD34172A798}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A845EDA6-31DC-FC2E-199F-5FD34172A798}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90D538BB-C80D-1CEC-1E34-F8174AC47060}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90D538BB-C80D-1CEC-1E34-F8174AC47060}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90D538BB-C80D-1CEC-1E34-F8174AC47060}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90D538BB-C80D-1CEC-1E34-F8174AC47060}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8522A3F8-9278-4983-6A4D-7E1631836D19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8522A3F8-9278-4983-6A4D-7E1631836D19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8522A3F8-9278-4983-6A4D-7E1631836D19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8522A3F8-9278-4983-6A4D-7E1631836D19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81B937EF-9DF1-AAFB-8097-1A27F0E1E332}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81B937EF-9DF1-AAFB-8097-1A27F0E1E332}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81B937EF-9DF1-AAFB-8097-1A27F0E1E332}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81B937EF-9DF1-AAFB-8097-1A27F0E1E332}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A69C8256-9682-4DC1-B99B-555CE7B00962}
+	EndGlobalSection
+EndGlobal

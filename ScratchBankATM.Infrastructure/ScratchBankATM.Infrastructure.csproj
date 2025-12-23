@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.17.5" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.4">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.4" />
+		<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="9.0.4" />
+		<PackageReference Include="Paramore.Brighter" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.Extensions.Hosting" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.MsSql" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.MsSql.Azure" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.MsSql.EntityFrameworkCore" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.Outbox.MsSql" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.ServiceActivator.Extensions.DependencyInjection" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.ServiceActivator.Extensions.Diagnostics" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.ServiceActivator.Extensions.Hosting" Version="9.7.8" />
+		<PackageReference Include="Paramore.Brighter.MessagingGateway.AzureServiceBus" Version="9.7.8" />
+		<PackageReference Include="Microsoft.Azure.AppConfiguration.AspNetCore" Version="6.0.1" />
+		<PackageReference Include="Azure.Core" Version="1.38.0" />
+		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.17.5" />
+		<PackageReference Include="Polly" Version="8.3.1" />
+	</ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScratchBankATM.Application\ScratchBankATM.Application.csproj" />
+    <ProjectReference Include="..\ScratchBankATM.Domain\ScratchBankATM.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Migrations\" />
+  </ItemGroup>
+
+</Project>
